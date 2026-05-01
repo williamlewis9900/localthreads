@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta name="robots" content="index, follow">
+<meta name="googlebot" content="index, follow">
+<meta name="bingbot" content="index, follow">
+
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Ultimate Guide to Custom Printed Apparel</title>
+  <link rel="icon" type="image/webp" href="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCjJkzMTN7uHHr06ArOTWXrt5VQ_XUR283H2F5Q22WsmKsgX_qmoOZsUPmQsILsNyn3qFEwVJbeq5tUD0eFPQd6z09X0Ugqr0M18JHZ8qgiA26TPkgdvcmG-tQ1ayyVkgqL9GLDX16NjSpdu2Bif2GMDVvVbILR3HAHGWmihb-SWhyEikD-AoPvQKitMU/s320/a.webp" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --navy: #0d1b2a;
+      --gold: #c9973a;
+      --gold-light: #e8b84b;
+      --cream: #faf6ef;
+      --mid: #f0e9dc;
+      --text: #1e1e1e;
+      --muted: #6b6b6b;
+      --white: #ffffff;
+      --border: #ddd3c0;
+      --shadow: rgba(13,27,42,0.12);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Lato', sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.8;
+    }
+
+    /* ── HEADER ── */
+    header {
+      background: var(--navy);
+      padding: 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 18px var(--shadow);
+    }
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 14px 32px;
+    }
+    .logo-wrap img {
+      height: 52px;
+      display: block;
+      filter: brightness(1.1);
+    }
+    nav a {
+      color: #ccc;
+      text-decoration: none;
+      margin-left: 28px;
+      font-size: 13px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-weight: 700;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--gold); }
+
+    /* ── HERO BANNER ── */
+    .hero {
+      background: linear-gradient(135deg, var(--navy) 0%, #1a3350 60%, #2a4a6a 100%);
+      padding: 72px 32px 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    .hero-tag {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      padding: 5px 16px;
+      border-radius: 2px;
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 5vw, 3.4rem);
+      font-weight: 900;
+      color: var(--white);
+      line-height: 1.18;
+      max-width: 820px;
+      margin: 0 auto 20px;
+    }
+    .hero h1 span { color: var(--gold-light); }
+    .hero p {
+      color: rgba(255,255,255,0.72);
+      font-size: 1.05rem;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* ── MAIN LAYOUT ── */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 24px 60px;
+    }
+
+    /* ── PAGE CARDS ── */
+    .page-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 44px 48px;
+      margin-top: 48px;
+      box-shadow: 0 4px 24px var(--shadow);
+      position: relative;
+      transition: box-shadow 0.2s;
+    }
+    .page-card:hover { box-shadow: 0 8px 36px rgba(13,27,42,0.16); }
+
+    .page-num {
+      position: absolute;
+      top: -15px;
+      left: 48px;
+      background: var(--gold);
+      color: var(--white);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 4px 14px;
+      border-radius: 2px;
+    }
+
+    .page-card h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.65rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid var(--mid);
+      line-height: 1.28;
+    }
+
+    .page-card p {
+      color: #333;
+      font-size: 1rem;
+      margin-bottom: 14px;
+      line-height: 1.82;
+    }
+    .page-card p:last-child { margin-bottom: 0; }
+
+    /* keyword anchors */
+    .page-card a {
+      color: var(--navy);
+      font-weight: 700;
+      text-decoration: underline;
+      text-decoration-color: var(--gold);
+      text-underline-offset: 3px;
+      transition: color 0.2s;
+    }
+    .page-card a:hover { color: var(--gold); }
+
+    /* ── ARTICLE IMAGE ── */
+    .article-img-wrap {
+      margin: 28px 0;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .article-img-wrap img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+      max-height: 420px;
+    }
+    .img-caption {
+      background: var(--mid);
+      padding: 10px 16px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      font-style: italic;
+      letter-spacing: 0.02em;
+    }
+
+    /* ── DIVIDER ── */
+    .section-divider {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 0 48px;
+      padding: 10px 0;
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      justify-content: center;
+    }
+    .section-divider span {
+      width: 40px;
+      height: 1px;
+      background: var(--border);
+    }
+    .section-divider em {
+      font-size: 11px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-style: normal;
+    }
+
+    /* ── PULL QUOTE ── */
+    .pull-quote {
+      border-left: 4px solid var(--gold);
+      padding: 14px 22px;
+      margin: 24px 0;
+      background: var(--mid);
+      border-radius: 0 4px 4px 0;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      color: var(--navy);
+      font-style: italic;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.7);
+      margin-top: 70px;
+    }
+    .footer-top {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 52px 32px 36px;
+      display: grid;
+      grid-template-columns: 1.6fr 1fr 1fr;
+      gap: 40px;
+    }
+    .footer-col h4 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem;
+      color: var(--white);
+      margin-bottom: 16px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .footer-col p { font-size: 0.88rem; line-height: 1.75; }
+    .footer-col ul { list-style: none; }
+    .footer-col ul li { margin-bottom: 9px; }
+    .footer-col ul li a {
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      font-size: 0.88rem;
+      transition: color 0.2s;
+    }
+    .footer-col ul li a:hover { color: var(--gold); }
+    .footer-logo { height: 44px; margin-bottom: 18px; }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      text-align: center;
+      padding: 20px 32px;
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.4);
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+    .footer-bottom span { color: var(--gold); }
+
+    /* ── PROGRESS BAR ── */
+    .progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      height: 3px;
+      background: var(--gold);
+      z-index: 999;
+      transition: width 0.1s;
+      width: 0%;
+    }
+
+    @media (max-width: 680px) {
+      .page-card { padding: 32px 22px; }
+      .footer-top { grid-template-columns: 1fr; }
+      .header-inner { padding: 12px 18px; }
+      nav { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- HEADER -->
+<header>
+  <div class="header-inner">
+    <div class="logo-wrap">
+      <a href="https://localthreads.co">
+        <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCjJkzMTN7uHHr06ArOTWXrt5VQ_XUR283H2F5Q22WsmKsgX_qmoOZsUPmQsILsNyn3qFEwVJbeq5tUD0eFPQd6z09X0Ugqr0M18JHZ8qgiA26TPkgdvcmG-tQ1ayyVkgqL9GLDX16NjSpdu2Bif2GMDVvVbILR3HAHGWmihb-SWhyEikD-AoPvQKitMU/s320/a.webp" alt="Local Threads Logo" />
+      </a>
+    </div>
+    <nav>
+      <a href="#page1">Intro</a>
+      <a href="#page3">Hats</a>
+      <a href="#page4">Shirts</a>
+      <a href="#page7">Hoodies</a>
+      <a href="#page10">Printing</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-tag">Complete Guide</div>
+  <h1>The Ultimate Guide to <span>Custom Printed Apparel</span></h1>
+  <p>From Custom Hats to Logo Shirts — everything you need to know about creating branded clothing that makes an impact.</p>
+</div>
+
+<!-- MAIN -->
+<div class="container">
+
+  <!-- PAGE 1 -->
+  <article class="page-card" id="page1">
+    <div class="page-num">Page 1</div>
+    <h2>The Ultimate Guide to Custom Printed Apparel: From Custom Hats to Logo Shirts</h2>
+    <p>Custom printed apparel is a powerful means of self-expression for businesses, sports teams, and even individual fashionists. From <a href="https://localthreads.co" rel="dofollow"><strong>custom printed hats</strong></a> for your next team event to company logo shirts to represent your brand, custom apparel is a great way to showcase your individuality. In this guide, we will show you how to produce custom business shirts, personalized trucker caps, and custom-made t-shirt printing that will help elevate your brand.</p>
+
+    <div class="article-img-wrap">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiI7tN5cXztWM6YEQwnRUF34MnLaBfBuWaJGK3X7YEGV8j1nQAhLkbchtOxhIdHK1ec4YsrlUcfQQE57c-1t8Q1sPe1-z3j-U-KV_EsTfB25sXt8SDtJACZTv5woHXArz54-m4bsIW_NHmiZvXrpBpPZPcygr1lumZtnb7mRS3cj2dhna8FQ3MHnVGqvHI/w640-h386/11.png" alt="Custom Printed Apparel" />
+      <div class="img-caption">Custom printed apparel — shirts, hats, hoodies and more for every brand and occasion.</div>
+    </div>
+
+    <p>The Importance of Custom Printed Apparel</p>
+    <p>Printed apparel offers a tangible way for businesses, communities, and individuals to showcase their identity. Custom apparel is a marketing powerhouse that increases branding and community building. Whether you are printing <a href="https://localthreads.co" rel="dofollow"><strong>company logo shirts</strong></a> or custom business shirts, apparel printing is not only fashionable, it's a tool for connecting with customers and staff.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 2 -->
+  <article class="page-card" id="page2">
+    <div class="page-num">Page 2</div>
+    <h2>The Power of Branded Apparel for Your Business</h2>
+    <p>When businesses invest in custom clothing, they can take advantage of the power of branded apparel to promote their business in a relatively cheap and effective way. Whether it's business uniforms, promotional items, or retail apparel, the option to print logos and designs onto products such as custom printed hats and highest quality custom hoodies means your brand will be noticed.</p>
+
+    <div class="pull-quote">"Custom apparel is not just fashionable — it's a tool for connecting with customers and staff."</div>
+
+    <p><a href="https://localthreads.co" rel="dofollow"><strong>Custom business shirts</strong></a> are a great choice to personalize your team's uniforms. Available in a variety of styles to meet different work settings, custom business shirts allow your employees to stand out in a stylish and professional way. You can have the shirts printed with your company's logo, slogan, or any other design element that represents your brand. The use of custom business shirts has become more common in the workplace, particularly amongst sales and customer service teams. Custom shirts worn by employees not only promote brand awareness but also provide an element of uniformity to your team — a crucial asset for any growing business.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 3 -->
+  <article class="page-card" id="page3">
+    <div class="page-num">Page 3</div>
+    <h2>Custom Printed Hats: A Versatile Marketing Tool</h2>
+    <p>Printed hats are one of the most common types of custom accessories. Custom hats are practical, fashionable, and versatile. From personalized trucker caps for your customers to branded hats for your employees, custom hats can be a great marketing tool.</p>
+    <p>Hats are available in a variety of styles, including snapbacks, beanies, and more, and can be embellished with your company logo or any other design you like. In fact, custom printed hats are an increasingly popular promotional product for both big and small businesses.</p>
+    <p>A fantastic choice for your marketing items is the <a href="https://localthreads.co" rel="dofollow"><strong>personalised trucker caps</strong></a>. These caps are trendy and practical, and are often worn to outdoor events, sporting events, and even during the day. The personalized trucker cap is available in numerous colors and styles, and can be printed with your logo or any design that matches your branding scheme.</p>
+    <p>Whether you're running an outdoor event for your business or would like to offer a stylish and fashionable piece of merchandise to your customers, the personalized trucker cap is a great way to advertise while offering a useful product.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 4 -->
+  <article class="page-card" id="page4">
+    <div class="page-num">Page 4</div>
+    <h2>Creating Professional Company Logo Shirts</h2>
+    <p>Company logo shirts are an excellent way to market your business. Branded shirts are a great way to project a professional image and maintain team cohesion. Company logo shirts can be used for uniforms, or as promotional items at meetings and conventions, helping to promote your business and keep your brand front of mind.</p>
+    <p>High-quality company logo shirts are made from comfortable and durable materials. Many companies opt for a <a href="https://localthreads.co" rel="dofollow"><strong>direct to garment printer</strong></a> for the best quality, long-lasting prints on their shirts. DTG printing provides sharp and detailed images, making it a great choice for printing logos and intricate designs onto fabric.</p>
+    <p>For business wear, custom business shirts are a great choice to personalize your team's uniforms. Available in a variety of styles to meet different work settings, custom business shirts allow your employees to stand out in a stylish and professional way. You can have the shirts printed with your company's logo, slogan, or any other design element that represents your brand.</p>
+    <p>The use of custom business shirts has become more common in the workplace, particularly amongst sales and customer service teams.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 5 -->
+  <article class="page-card" id="page5">
+    <div class="page-num">Page 5</div>
+    <h2>Personalizing Trucker Caps for Your Brand</h2>
+    <p>A fantastic choice for your marketing items is the personalized trucker cap. These caps are trendy and practical, and are often worn to outdoor events, sporting events, and even during the day. The personalized trucker cap is available in numerous colors and styles, and can be printed with your logo or any design that matches your branding scheme.</p>
+    <p>Whether you're running an outdoor event for your business or would like to offer a stylish and fashionable piece of merchandise to your customers, the personalized trucker cap is a great way to advertise while offering a useful product.</p>
+    <p>Best Quality Custom Hoodies for Comfort and Fashion</p>
+    <p>Hoodies are a classic piece of clothing that's both comfortable and stylish. When it comes to making custom clothing that looks stylish and functional, <a href="https://localthreads.co" rel="dofollow"><strong>highest quality custom hoodies</strong></a> are the perfect choice. Custom hoodies are ideal for casual wear, workplaces, and even trade shows and team-building activities.</p>
+    <p>When making highest quality custom hoodies, it's important to select materials that will be soft and comfortable, but also durable. Businesses often opt to add their logos, slogans, or artwork to their hoodies.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 6 -->
+  <article class="page-card" id="page6">
+    <div class="page-num">Page 6</div>
+    <h2>Best Quality Custom Hoodies for Comfort and Fashion</h2>
+    <p>Direct to garment printing is ideal for hoodies, and enables businesses to create detailed prints that will withstand repeated washings.</p>
+    <p>Customized Shirts and Hats for Every Event</p>
+    <p>If you really want to impress and give your customers a full ensemble, <a href="https://localthreads.co" rel="dofollow"><strong>personalized shirts and hats</strong></a> are the way to go. Whether it's for custom printed hats, personalized t-shirts, or a combination of both, these can be used for any occasion, whether it be a corporate event, a special occasion, or just for fun. Personalized shirts and hats can be tailored to fit the needs of any occasion, so you can mix and match the items to create the ideal outfit.</p>
+    <p>Personalized shirts and hats are often used by businesses and organizations as a merchandise product, to build lasting relationships with customers. They can also be used to remind customers of the event or experience, making them an effective part of your marketing strategy.</p>
+    <p>From custom printed hats to company logo shirts to personalized trucker caps, custom apparel can be created to fit any need — and any budget.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 7 -->
+  <article class="page-card" id="page7">
+    <div class="page-num">Page 7</div>
+    <h2>Print Custom T-Shirt: Essential for Great Branding</h2>
+    <p>A <a href="https://localthreads.co" rel="dofollow"><strong>print custom t shirt</strong></a> is the perfect item to showcase your brand or business. Custom t-shirts are a convenient way for your customers to display your brand, and they make a great medium for displaying your business' designs. With premium printing techniques such as direct to garment printing, you can produce t-shirts as distinctive as your business.</p>
+    <p>Whether you are selling a special design for a promotion, or need to supply uniforms for your staff, print custom t-shirts are a must-have product for any business or event. They are comfortable and prominent and can even promote your company's identity.</p>
+
+    <div class="pull-quote">"With the right print custom t-shirt, your brand walks into every room before you do."</div>
+
+    <p>Printful Custom T-Shirts for Easy Printing</p>
+    <p>If you're looking for an easy way to design and print your custom clothing, <a href="https://localthreads.co" rel="dofollow"><strong>printful custom t shirts</strong></a> are the answer. Printful is an on-demand printing company that makes it easy to design and print custom t-shirts.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 8 -->
+  <article class="page-card" id="page8">
+    <div class="page-num">Page 8</div>
+    <h2>Printful Custom T-Shirts for Easy Printing</h2>
+    <p>This service is ideal for companies looking to quickly create and ship high-quality custom t-shirts without having to invest in a large inventory.</p>
+    <p>Printful allows you to design your own custom t-shirts and other products, such as hats, hoodies, and so on. You can choose from a variety of sizes and colors, and different printing technologies, including direct to garment printing to ensure your custom designs are of the highest quality.</p>
+    <p>The Advantages of Custom-made T-Shirt Printing</p>
+    <p>Custom clothing has come a long way, and so have the printing processes that are used to print designs onto t-shirts. <a href="https://localthreads.co" rel="dofollow"><strong>Custom made t shirt printing</strong></a> is limitless. Whether you're selecting the right type of fabric and size, or considering the type of printing technique to use, custom-made t-shirt printing will see your design come to life.</p>
+    <p>Whether you're printing with a direct to garment printer or heat transfers, custom-made t-shirt printing enables you to design your own personalized artwork for all garments. From designing t-shirts for an event to creating designs to sell, custom-made prints ensure your designs are high quality, colorful, and effective.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 9 -->
+  <article class="page-card" id="page9">
+    <div class="page-num">Page 9</div>
+    <h2>Custom Shirt Maker: A Design Platform for Your Product</h2>
+    <p>Whether you're a business or an individual looking to design your own clothing, a <a href="https://localthreads.co" rel="dofollow"><strong>custom shirt maker</strong></a> can be a useful resource. Online programs that enable you to design your own shirts, upload artwork or logos, and select the style, color, and fabric you want. A custom shirt maker makes it easy to create custom shirts.</p>
+    <p>You can select the type of fabric and color, and upload your company logo or artwork, to create the perfect design. After designing your shirt, the shirt maker will print your custom designs and send the merchandise to you.</p>
+
+    <div class="pull-quote">"A custom shirt maker transforms your vision into wearable reality — no design experience required."</div>
+
+    <p>From individual creators to large enterprises, a custom shirt maker democratizes the design process. Whether you need a one-off shirt for a special event or hundreds of uniforms for a growing team, the right platform makes it simple, fast, and affordable to produce exactly what your brand needs.</p>
+  </article>
+
+  <div class="section-divider"><span></span><em>Continued</em><span></span></div>
+
+  <!-- PAGE 10 -->
+  <article class="page-card" id="page10">
+    <div class="page-num">Page 10</div>
+    <h2>Conclusion</h2>
+    <p>Custom printed apparel is a powerful resource for businesses, non-profits, or individuals who want to stand out. From custom printed hats to company logo shirts to personalized trucker caps, custom apparel can be created to fit any need. Through methods such as direct to garment printing or by working with companies like Printful for print custom t-shirts, custom designs can be easily realized.</p>
+    <p>Custom apparel can boost your branding, produce uniforms for your business, or simply let you express your individuality. Whether it's highest quality custom hoodies or business custom shirts, custom printed apparel is the perfect way to make a statement.</p>
+    <p>With the plethora of customization possibilities available today, you can make sure your brand shines the way you want it to. So, get designing your custom apparel shirts, hats, and more, and your next marketing campaign will be a printing sensation!</p>
+  </article>
+
+</div><!-- /.container -->
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-col">
+      <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCjJkzMTN7uHHr06ArOTWXrt5VQ_XUR283H2F5Q22WsmKsgX_qmoOZsUPmQsILsNyn3qFEwVJbeq5tUD0eFPQd6z09X0Ugqr0M18JHZ8qgiA26TPkgdvcmG-tQ1ayyVkgqL9GLDX16NjSpdu2Bif2GMDVvVbILR3HAHGWmihb-SWhyEikD-AoPvQKitMU/s320/a.webp" alt="Local Threads" class="footer-logo" />
+      <p>Your go-to destination for premium custom printed apparel. From hats to hoodies, we bring your brand to life with quality and care.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#page1">Introduction</a></li>
+        <li><a href="#page3">Custom Hats</a></li>
+        <li><a href="#page4">Logo Shirts</a></li>
+        <li><a href="#page6">Hoodies</a></li>
+        <li><a href="#page7">Custom T-Shirts</a></li>
+        <li><a href="#page9">Shirt Maker</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="https://localthreads.co">Custom Printed Hats</a></li>
+        <li><a href="https://localthreads.co">Company Logo Shirts</a></li>
+        <li><a href="https://localthreads.co">Trucker Caps</a></li>
+        <li><a href="https://localthreads.co">Custom Hoodies</a></li>
+        <li><a href="https://localthreads.co">Print Custom T-Shirts</a></li>
+        <li><a href="https://localthreads.co">Custom Shirt Maker</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2026 <span>Local Threads</span>. All rights reserved. | Custom Printed Apparel for Every Occasion.</p>
+  </div>
+</footer>
+
+<script>
+  // Reading progress bar
+  window.addEventListener('scroll', () => {
+    const scrollTop = document.documentElement.scrollTop;
+    const docHeight = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+    const progress = (scrollTop / docHeight) * 100;
+    document.getElementById('progressBar').style.width = progress + '%';
+  });
+</script>
+
+</body>
+</html>
